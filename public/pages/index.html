@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="https://www.cps.sp.gov.br/favicon.ico" />
+    <title>DSM | Cadastro</title>
+    <link rel="stylesheet" href="/assets/css/main.css" />
+  </head>
+  <body>
+    <main class="card">
+        <h1 class="title">Cadastro</h1>
+            <label for="usuario">Nome de usuário</label>
+            <input type="usuario" required id="usuario" class="formu">
+            <label for="email">Email</label>
+            <input type="email" required id="email" class="formu">
+      <div class="actions">
+          <button class="btn-link" id="save">Cadastrar</button>
+        <button class="btn-link btn-secondary" id="limpar">Limpar</button>
+      </div>
+      <section id="result"></section>
+      <section class="user-list">
+        <table class="user-table" >
+          <thead>
+            <tr>
+              <th>Nome</th>
+              <th>Email</th>
+              <th>Ações</th>
+            </tr>
+          </thead>
+          <tbody id="users-table-body"></tbody>
+        </table>
+
+      </section>
+    </main>
+    <script src="/assets/js/main.js"></script>
+  </body>
+</html>
